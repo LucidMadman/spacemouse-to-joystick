@@ -1,3 +1,6 @@
+currently in development
+
+
 # SpaceMouse to vJoy Driver
 
 Convert your 3DConnexion SpaceMouse into a standard Windows joystick using vJoy virtual driver. Perfect for using SpaceMouse in games like Star Citizen, Elite Dangerous, or any application that supports joystick input.
