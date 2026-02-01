@@ -62,11 +62,11 @@ py -m pip install vgamepad hidapi
 Clone this repository or download the ZIP:
 
 ```bash
-git clone https://github.com/yourusername/spacemouse-vjoy-driver.git
+git clone https://github.com/GavinViney/spacemouse-to-joystick.git
 cd spacemouse-vjoy-driver
 ```
 
-Or download the ZIP file and extract it.
+Or download the [ZIP file}(https://github.com/GavinViney/spacemouse-to-joystick/archive/refs/heads/main.zip) and extract it.
 
 ## Usage
 
@@ -274,8 +274,8 @@ MIT License - See [LICENSE](LICENSE) file for details
 
 ## Support
 
-- **Issues:** [GitHub Issues](https://github.com/yourusername/spacemouse-vjoy-driver/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourusername/spacemouse-vjoy-driver/discussions)
+- **Issues:** [GitHub Issues](https://github.com/GavinViney/spacemouse-to-joystick/issues)
+- **Discussions:** [GitHub Discussions](*NOT SURE WHERE THIS SHOULD POINT?*)
 
 ## FAQ
 
